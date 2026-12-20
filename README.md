@@ -20,6 +20,9 @@ Stack: Python 3.12 on Linux, CPU only; exact versions pinned in `requirements.tx
 |---|---|---|
 | 1 | `python data/generate_data.py` | `orders.csv rows: 12400 \| unique order_id: 12000 \| duplicates: 400 ...` |
 | 2 | `PYTHONPATH=. python scripts/partA_clean_and_audit.py` | `cleaned row count: 11960` (then split sizes, NumPy check, test p-values) and writes `reports/partA_data_audit.md` |
+| 3 | `PYTHONPATH=. python scripts/partB_eta.py` | `runs logged 41 + FINAL \| chosen G02 Lasso \| test RMSE 6.1100 ...` (about 1.5 min) |
+| 4 | `PYTHONPATH=. python scripts/partB_cancel_risk.py` | `threshold 0.10 \| test cost 6020.1 vs 0.5 7600.3 \| test PR-AUC 0.2443` |
+| 5 | `PYTHONPATH=. python scripts/partB_neural.py` | `best epoch 6 val PR-AUC 0.2260 \| stopped after epoch 14` then the test comparison table |
 
 ## Data dictionary
 
