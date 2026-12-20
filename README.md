@@ -23,6 +23,7 @@ Stack: Python 3.12 on Linux, CPU only; exact versions pinned in `requirements.tx
 | 3 | `PYTHONPATH=. python scripts/partB_eta.py` | `runs logged 41 + FINAL \| chosen G02 Lasso \| test RMSE 6.1100 ...` (about 1.5 min) |
 | 4 | `PYTHONPATH=. python scripts/partB_cancel_risk.py` | `threshold 0.10 \| test cost 6020.1 vs 0.5 7600.3 \| test PR-AUC 0.2443` |
 | 5 | `PYTHONPATH=. python scripts/partB_neural.py` | `best epoch 6 val PR-AUC 0.2260 \| stopped after epoch 14` then the test comparison table |
+| 6 | `PYTHONPATH=. python scripts/partC_customer_intelligence.py` | `sparsity 0.9179 \| RMSE global-mean 1.1751 \| item-based 1.0055` and the three top-5 lists |
 
 ## Data dictionary
 
