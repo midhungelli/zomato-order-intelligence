@@ -26,6 +26,7 @@ from src.reporting import md_table
 SEED = 42
 THRESHOLDS = [0.25, 0.30, 0.35, 0.40, 0.45, 0.50]
 HUMAN_PATH = "data/human_accuracy_grades.json"
+JUDGE_NOTE = ("The judge is too lenient: it gives 3 or 4 to answers that state the opposite of the policy (late-delivery credit, cash limit, unreachable rider), because a small model rewards answers that mention the right policy id and sound polite. Its accuracy scores should not be trusted without human spot checks.")
 
 
 def cell(text, n=220):
@@ -323,10 +324,10 @@ def main():
         theirs = np.array([s["accuracy"]["score"] for s, _ in judged[:8]], dtype=float)
         mad = float(np.mean(np.abs(mine - theirs)))
         within = float(np.mean(np.abs(mine - theirs) <= 1))
-        out.append(f"\nHuman versus judge on 8 answers (my own accuracy grades in `{HUMAN_PATH}`):\n")
+        out.append(f"\nHuman versus judge on 8 answers (my own accuracy grades in `{HUMAN_PATH}`: I marked each answer correct, partly correct or wrong against the policy, scored 5, 3 or 1):\n")
         out.append(md_table(pd.DataFrame({"question": [cell(h["question"], 70) for h in human], "my score": mine.astype(int),
                                           "judge score": theirs.astype(int)})))
-        out.append(f"\nMean absolute difference = **{mad:.3f}**; share within one point = **{within:.3f}**.\n")
+        out.append(f"\nMean absolute difference = **{mad:.3f}**; share within one point = **{within:.3f}**. " + JUDGE_NOTE + "\n")
         print(f"human vs judge MAD {mad:.3f} within-1 {within:.3f}")
     else:
         out.append(f"\nHuman versus judge comparison: PENDING — fill `my_accuracy_score` (1 to 5) for the 8 answers in `{HUMAN_PATH}` and re-run.\n")

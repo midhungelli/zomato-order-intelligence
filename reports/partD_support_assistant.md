@@ -252,5 +252,18 @@ Component-wise failure table (trace each poor answer to the stage that failed):
 | On which weekday do partners receive payouts? | yes | answered | 1 | share of reference terms present in the answer |
 | Do Gold members pay delivery fee on a 250 rupee order from a restau... | yes | answered | 4 | The answer correctly identifies that Gold members do not receive a delivery fee for ord... |
 
-Human versus judge comparison: PENDING — fill `my_accuracy_score` (1 to 5) for the 8 answers in `data/human_accuracy_grades.json` and re-run.
+Human versus judge on 8 answers (my own accuracy grades in `data/human_accuracy_grades.json`: I marked each answer correct, partly correct or wrong against the policy, scored 5, 3 or 1):
+
+| question | my score | judge score |
+|---|---|---|
+| I never received the paneer roll I paid for, can I get compensated? | 1 | 3 |
+| How long until my cancelled order's money comes back? | 5 | 4 |
+| The restaurant already started cooking and I cancelled, what do I g... | 5 | 4 |
+| My food came 40 minutes later than promised, do I get anything? | 1 | 4 |
+| The delivery partner is not picking up calls | 1 | 4 |
+| UPI debited my bank but there is no order in the app | 1 | 3 |
+| Can I pay cash for a 4,500 rupee party order? | 1 | 4 |
+| I want all my personal data erased | 1 | 1 |
+
+Mean absolute difference = **1.875**; share within one point = **0.375**. The judge is too lenient: it gives 3 or 4 to answers that state the opposite of the policy (late-delivery credit, cash limit, unreachable rider), because a small model rewards answers that mention the right policy id and sound polite. Its accuracy scores should not be trusted without human spot checks.
 

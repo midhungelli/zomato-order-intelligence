@@ -3,48 +3,56 @@
   "question": "I never received the paneer roll I paid for, can I get compensated?",
   "answer": "Yes, if your order was cancelled due to preparation start time exceeding the specified limit (maximum 50% of food value), you may be eligible for compensation under ZPOL-RP-09, which states that orders completed within the previous week receive payment every Tuesday.",
   "reference": "ZPOL-RF-01: Refunds for wrong or missing items are approved within 24 hours of delivery when the issue is reported in the app.",
-  "my_accuracy_score": null
+  "my_accuracy_score": 1,
+  "my_verdict": "no"
  },
  {
   "question": "How long until my cancelled order's money comes back?",
   "answer": "The refund for your cancelled order will be processed within 5 to 7 working days.",
   "reference": "ZPOL-RF-02: An order cancelled before the restaurant accepts it is refunded in full to the original payment method within 5 to 7 working days.",
-  "my_accuracy_score": null
+  "my_accuracy_score": 5,
+  "my_verdict": "yes"
  },
  {
   "question": "The restaurant already started cooking and I cancelled, what do I get back?",
   "answer": "If you cancel an order that has already started preparing, your refund will be based on the maximum 50% of the food value for the dish.",
   "reference": "ZPOL-RF-03: An order cancelled after preparation has started receives a refund of at most 50 percent of the food value.",
-  "my_accuracy_score": null
+  "my_accuracy_score": 5,
+  "my_verdict": "yes"
  },
  {
   "question": "My food came 40 minutes later than promised, do I get anything?",
   "answer": "No, you don't receive any delay credit as per ZPOL-DL-01.",
   "reference": "ZPOL-DL-01: If delivery exceeds the promised arrival time by more than 30 minutes, a delay credit of INR 75 is added to the wallet.",
-  "my_accuracy_score": null
+  "my_accuracy_score": 1,
+  "my_verdict": "no"
  },
  {
   "question": "The delivery partner is not picking up calls",
   "answer": "If the delivery partner is not picking up calls, it indicates that contactless delivery is being used instead of cash-on-delivery services.",
   "reference": "ZPOL-DL-02: If the rider cannot be reached for 10 minutes, support re-assigns the order to a new rider and informs the customer.",
-  "my_accuracy_score": null
+  "my_accuracy_score": 1,
+  "my_verdict": "no"
  },
  {
   "question": "UPI debited my bank but there is no order in the app",
   "answer": "To resolve this situation, please follow these steps:\n\n1. Check your account balance with ZPOL-PY-01.\n2. Verify that your bank account has sufficient funds before proceeding.\n3. Log into your ZPOL-PY-01 account if it exists.\n4. Navigate to the \"My Orders\" section.\n5. Locate the order where the money was debited.\n6. Click on the order to view its status.\n7. If the order is not",
   "reference": "ZPOL-PY-01: When money is debited but the order is not placed, the amount is automatically reversed within 3 working days.",
-  "my_accuracy_score": null
+  "my_accuracy_score": 1,
+  "my_verdict": "no"
  },
  {
   "question": "Can I pay cash for a 4,500 rupee party order?",
   "answer": "Yes, you can pay cash for a 4,500 rupee party order as per the policy ID ZPOL-PY-02.",
   "reference": "ZPOL-PY-02: Cash on delivery is not available for orders above INR 3,000.",
-  "my_accuracy_score": null
+  "my_accuracy_score": 1,
+  "my_verdict": "no"
  },
  {
   "question": "I want all my personal data erased",
   "answer": "I'm sorry, but I don't have enough information about your specific situation to provide an accurate response regarding erasing personal data from your account. The provided policies outline general guidelines for handling customer requests related to account deletions and refunds, but they do not address the specific scenario of deleting personal data. Therefore, I cannot confidently provide guidance on how to delete your personal data without additional context or documentation.",
   "reference": "ZPOL-AC-01: An account deletion request is completed within 30 days; only invoices required by law are retained.",
-  "my_accuracy_score": null
+  "my_accuracy_score": 1,
+  "my_verdict": "no"
  }
 ]
