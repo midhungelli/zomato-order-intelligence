@@ -1,0 +1,30 @@
+{
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimension": 384,
+  "max_norm_error": 5.960464477539063e-08,
+  "distance": "cosine",
+  "documents": 18,
+  "collection_count": 18,
+  "longest_text_chars": 130,
+  "longest_indexed_chars": 142,
+  "chunks_text": 18,
+  "chunks_indexed": 18,
+  "filtered_query": "money back for my order",
+  "filtered_where": {
+    "category": "RF"
+  },
+  "filtered_results": [
+    [
+      "ZPOL-RF-03",
+      0.533
+    ],
+    [
+      "ZPOL-RF-02",
+      0.521
+    ],
+    [
+      "ZPOL-RF-01",
+      0.4428
+    ]
+  ]
+}

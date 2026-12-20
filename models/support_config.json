@@ -1,0 +1,5 @@
+{
+  "threshold": 0.25,
+  "retriever": "hybrid+rerank",
+  "refusal": "I don't have information about that. Please contact support."
+}
