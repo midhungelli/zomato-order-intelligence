@@ -1,0 +1,10 @@
+[
+ {"question": "Do you deliver to London?", "type": "near-domain"},
+ {"question": "Can I order beer along with my biryani?", "type": "near-domain"},
+ {"question": "Is there a student discount on weekend orders?", "type": "near-domain"},
+ {"question": "Can I tip my rider after the delivery is completed?", "type": "near-domain"},
+ {"question": "What is the capital of France?", "type": "far-domain"},
+ {"question": "Who won the cricket world cup in 2011?", "type": "far-domain"},
+ {"question": "How do I fix a flat bicycle tyre?", "type": "far-domain"},
+ {"question": "What is the boiling point of water at sea level?", "type": "far-domain"}
+]
